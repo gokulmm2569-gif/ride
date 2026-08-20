@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap");
+
+:root {
+  color: #172126;
+  background: #f4f5f2;
+  font-family: "DM Sans", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+.shell { min-height: 100vh; background: linear-gradient(135deg, #f4f5f2 0%, #e9efeb 100%); }
+.navigation { display: flex; justify-content: space-between; align-items: center; padding: 24px 6vw; color: #fff; background: #12171a; }
+.wordmark, h1 { font-family: "Plus Jakarta Sans", sans-serif; }
+.wordmark { font-size: 1.2rem; font-weight: 700; }
+.status { color: #d9f85a; font-size: .85rem; }
+.welcome { max-width: 760px; padding: 15vh 6vw; }
+.eyebrow { color: #246b7a; font-size: .82rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+h1 { max-width: 680px; margin: 18px 0; font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.02; }
+.intro { max-width: 520px; color: #66747a; font-size: 1.15rem; line-height: 1.6; }

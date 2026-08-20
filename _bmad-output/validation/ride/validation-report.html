@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PRD Validation: ride.md</title>
+<style>
+body{font:15px/1.6 system-ui,sans-serif;max-width:960px;margin:0 auto;padding:32px;color:#1c1917;background:#fafaf9}header{display:flex;justify-content:space-between;border-bottom:1px solid #e7e5e4;padding-bottom:16px}h1{font-size:22px}h2{font-size:16px}h3{font-size:14px;color:#78716c}.path{color:#78716c;font:12px monospace}.grade{background:#dc2626;color:white;padding:8px 16px;border-radius:8px;font-weight:600;height:max-content}.synthesis,.card,details,.mechanical{background:white;border:1px solid #e7e5e4;border-radius:8px;padding:16px 20px;margin:18px 0}.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}.card{margin:0}.verdict{font-weight:600;color:#dc2626}.sev{font-size:11px;font-weight:700;text-transform:uppercase}.critical{color:#dc2626}.high{color:#ea580c}.medium{color:#ca8a04}.low{color:#64748b}li{margin:8px 0}footer{border-top:1px solid #e7e5e4;margin-top:32px;padding-top:16px;color:#78716c;font:12px monospace}
+</style>
+</head>
+<body>
+<header><div><h1>ride.md - Validation Report</h1><div class="path">_bmad/scripts/ride.md</div></div><div class="grade">Poor</div></header>
+<section class="synthesis"><p><strong>Do not approve for UX, architecture, or story breakdown.</strong> ride.md is a useful technical scaffold with a recognizable customer booking flow, but it is not a decision-ready PRD.</p><p>The largest risks are missing product strategy and MVP boundaries, an incomplete ride state machine, undefined routing/fare/payment behavior, vague security and NFRs, and no testable acceptance criteria.</p></section>
+<div class="summary">
+<div class="card">Decision-readiness<br><span class="verdict">broken</span></div>
+<div class="card">Substance over theater<br><span class="verdict">thin</span></div>
+<div class="card">Strategic coherence<br><span class="verdict">broken</span></div>
+<div class="card">Done-ness clarity<br><span class="verdict">broken</span></div>
+<div class="card">Scope honesty<br><span class="verdict">broken</span></div>
+<div class="card">Downstream usability<br><span class="verdict">broken</span></div>
+<div class="card">Shape fit<br><span class="verdict">broken</span></div>
+</div>
+<details open><summary><h2>Critical findings</h2></summary><ul>
+<li><b class="sev critical">Critical</b> Missing product decision contract: target customers, geography, operating model, thesis, MVP boundary, and trade-offs are absent. Fix: define them before planning.</li>
+<li><b class="sev critical">Critical</b> No thesis or measurable success definition: the scope is a capability list without outcome or counter-metrics. Fix: define the product bet and guardrails.</li>
+<li><b class="sev critical">Critical</b> No testable definition of complete delivery: the final flow omits failure paths, authorization, concurrency, and acceptance criteria. Fix: add stable testable requirements and E2E scenarios.</li>
+<li><b class="sev critical">Critical</b> Ride lifecycle is incomplete: statuses have no transition rules and rejection has no endpoint. Fix: define the state machine, actors, terminal states, and invalid transitions.</li>
+</ul></details>
+<details open><summary><h2>High findings</h2></summary><ul>
+<li>Routing and fare inputs lack a provider, units, validation, failure behavior, precision, and currency policy.</li>
+<li>Payment behavior is absent despite estimated and final fare fields.</li>
+<li>Driver onboarding, document review, approval, and verification enforcement are unspecified.</li>
+<li>JWT storage, logout/revocation, refresh, rate limits, recovery, and audit controls are unspecified.</li>
+<li>Security, performance, accessibility, availability, and observability NFRs have no measurable bounds.</li>
+<li>The consumer multi-role product needs journey-led requirements, not only pages and APIs.</li>
+</ul></details>
+<details><summary><h2>Medium and low findings</h2></summary><ul><li>No named user journeys, non-goals, assumptions, admin safety rules, data lifecycle policy, or value-based delivery checkpoints.</li><li>Terminology drifts between drop location, destination, ride type, and vehicle type.</li><li>Portfolio language is not product acceptance.</li></ul></details>
+<section class="mechanical"><h3>Approval gate</h3><p><strong>Rejected for downstream planning.</strong> Add the product thesis and MVP, complete lifecycle, routing/fare/payment decisions, driver onboarding, security policies, named journeys, success/counter-metrics, non-goals, and acceptance criteria. Then rerun validation.</p></section>
+<footer>Rubric: _bmad-output/validation/ride/review-rubric.md · Run: 2026-08-20</footer>
+</body>
+</html>
